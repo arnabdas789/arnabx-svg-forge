@@ -1,1 +1,8 @@
-{"name": "\ud83d\uddbc\ufe0f ArnabX SVG Forge", "short_name": "\ud83d\uddbc\ufe0f ArnabX SVG Forge", "start_url": "./", "display": "standalone"}
+{
+  "name": "Svg Forge",
+  "short_name": "Svg Forge",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
